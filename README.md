@@ -3,6 +3,7 @@ This project provides a basic template for managing multiple Python libraries de
 
 ## Authors
 - **Developer**: [Fábio Oliveira](https://github.com/obs-fabio)
+- **Advisor**: [Julio Vargas](https://github.com/julncc)
 - **Advisor**: [Natanael Junior](https://github.com/natmourajr/natmourajr)
 
 ## Usage

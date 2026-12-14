@@ -13,6 +13,7 @@ import seaborn as sns
 
 import lps_ml.core as ml_core
 import lps_ml.model.cnn as lps_cnn
+
 def _save_heatmap(values, formatted, filename):
 
     formatted_multiline = np.empty_like(formatted, dtype=object)
